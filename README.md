@@ -1,12 +1,27 @@
 # BlHttps
 
+BlHttps is a [RedBlocklandLoader](https://gitlab.com/Eagle517/redblocklandloader) module that adds HTTP and HTTPS support to TorqueScript in Blockland.
+
+It allows client and server add-ons to communicate with web APIs, send and receive data, and open web links in the default browser.
+
+Requests run asynchronously using Windows' native WinHTTP library, with responses returned through TorqueScript callbacks.
+
 ## Build
 
-Run `.\build.bat` from the repository root.
+Requires Windows and Visual Studio or Visual Studio Build Tools with the **Desktop development with C++** workload installed.
 
-The 32-bit DLL is written to `build\BlHttps.dll`. RedoBlHooks and TSFuncs are included in `external/`.
+All other dependencies are included in `external/`.
 
-## Install
+Run from the repository root:
 
-1. In the folder containing `Blockland.exe`, create `modules` if it doesn't exist.
-2. Copy `build\BlHttps.dll` to `modules\BlHttps.dll`.
+```bat
+build.bat
+```
+
+The compiled 32-bit DLL will be located at `build\BlHttps.dll`.
+
+## Installation
+
+1. Install [RedBlocklandLoader](https://gitlab.com/Eagle517/redblocklandloader).
+2. Create a `modules` folder in your Blockland directory if it doesn't already exist.
+3. Copy `BlHttps.dll` into the `modules` folder.
